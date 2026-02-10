@@ -1,0 +1,20 @@
+{
+  "name": "pm-agent-skills",
+  "version": "1.0.0",
+  "description": "Vendor-agnostic AI agent skills for Product Managers",
+  "author": "Converted from jinjin1/Cursor-for-Product-Managers",
+  "license": "MIT",
+  "skills": [
+    "skills/pm-strategic-copilot",
+    "skills/product-strategy-review",
+    "skills/continuous-discovery",
+    "skills/idea-prioritization",
+    "skills/product-documents",
+    "skills/task-management",
+    "skills/setup-initiative"
+  ],
+  "shared": [
+    "_shared/writing-standards.md",
+    "_shared/meeting-notes-guide.md"
+  ]
+}
